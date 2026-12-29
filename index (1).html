@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>إلى بتول</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fbf3f6;--card:#fff;--fg:#3a1f33;--soft:#85647a;--accent:#9d3566;--leaf:#3f7a68;--line:#ecd3df}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Tajawal,Tahoma,sans-serif;font-size:17px;line-height:2}
+.wrap{max-width:640px;margin:auto;padding:12px 16px 48px}
+nav{position:sticky;top:0;background:var(--bg);display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding-block:10px;z-index:5}
+nav a{color:var(--soft);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:2px 13px;font-size:14px}
+nav a.on{background:var(--accent);border-color:var(--accent);color:#fff}
+h1,h2{font-family:'Aref Ruqaa',serif;color:var(--accent);text-align:center;line-height:1.6;margin:20px 0 8px}
+h1{font-size:2.8rem}
+.c{text-align:center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 20px;margin-block:14px}
+.card h3{margin:0;color:var(--leaf)}
+button,.btn{font:700 16px Tajawal,Tahoma,sans-serif;background:var(--accent);color:#fff;border:2px solid var(--accent);border-radius:99px;padding:8px 24px;cursor:pointer;text-decoration:none;display:inline-block}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sw{height:80px;border-radius:12px}
+.game{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.game button{aspect-ratio:1;padding:0;font-size:2rem;border-radius:14px}
+textarea{width:100%;min-height:90px;font:inherit;border:1px solid var(--line);border-radius:12px;padding:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+<a href="#home">الرئيسية</a><a href="#message">رسالتي</a><a href="#garden">حديقة الورود</a><a href="#answer">قرارج</a><a href="#colors">الألوان</a><a href="#libra">برجج</a><a href="#game">لعبة</a>
+</nav>
+
+<section id="home" class="c">
+<div style="font-size:4rem">🌷</div>
+<h1>بتول</h1>
+<p>صفحة صغيرة انعملت إلج.<br>اقريها على راحتج، وما بيها أي إلزام.</p>
+<a class="btn" href="#message">افتحي الرسالة</a>
+</section>
+
+<section id="message">
+<h2>كلام من القلب</h2>
+<div class="card">
+<p>بتول، مرحبا.</p>
+<p>أعرف إنج رفضتي فكرة نتعرف على بعض، وآني أحترم هذا. ما جاي حتى ألح عليج ولا أحرجج. بس إذا يريحج تگولين، حاب أفهم: شنو الشي اللي خلاج ترفضين؟ يمكن خوف، يمكن ظرف، يمكن شي بطريقتي. ومو لازم تشرحين إذا ما تحبين.</p>
+<p>آني الفكرة عجبتني من گلبي. لفتت انتباهي شخصيتج وأسلوبج وتصرفاتج، حتى قبل ما نحچي. وعبالي أتعرف عليج أكثر وأكثر، أعرف شنو يفرحج وشنو يضوجج وشنو تحلمين بيه.</p>
+<p>وأحب أكون سند إلج، أساعدج باللي أگدر عليه، وأسمعج من تحتاجين أحد يسمع. بدون مقابل وبدون استعجال.</p>
+<p>وكلشي براحتج. خطوتج إنتي تحددينها، وإذا وگفتي بأي مكان أوگف وياج.</p>
+<p>وإذا بقى جوابج لا، تبقين محترمة وغالية، وما يتغير احترامي إلج.</p>
+</div>
+</section>
+
+<section id="garden" class="c">
+<h2>حديقة الورود</h2>
+<p>دوسي على وردة.</p>
+<div class="grid">
+<button data-m="إلج كل الاحترام.">🌹 جوري</button>
+<button data-m="ضحكتج تستاهل تبقى.">🌷 توليب</button>
+<button data-m="أتمنى يومج هادئ مثل الورد.">🌸 زهرة الكرز</button>
+<button data-m="الله يفتحلج كل باب تريدينه.">🌻 عباد الشمس</button>
+</div>
+<p class="card" id="flower">كل وردة بيها أمنية.</p>
+</section>
+
+<section id="answer" class="c">
+<h2>القرار إلج</h2>
+<p>الجوابين مقبولين، واختاري اللي يريحج.</p>
+<button data-a="فرحتيني. نبدي على مهلج، وبالحدود اللي ترتاحين بيها.">موافقة نتعرف</button>
+<button data-a="تمام، أحترم قرارج. ما راح ألح، وأتمنالج كل خير.">لا، شكراً</button>
+<div class="card" id="reply" hidden>
+<p id="replyText"></p>
+<p>إذا تحبين تگولين السبب أو أي شي، اكتبيه وانسخيه ودزيه لعلي. الصفحة ما تدز شي من نفسها.</p>
+<textarea id="note"></textarea>
+<button id="copy">انسخي</button>
+</div>
+</section>
+
+<section id="colors" class="c">
+<h2>الألوان</h2>
+<div class="grid">
+<div class="card"><div class="sw" style="background:#f3b6c8"></div>وردي: الرقة</div>
+<div class="card"><div class="sw" style="background:#a9d3ee"></div>سمائي: الهدوء</div>
+<div class="card"><div class="sw" style="background:#b9e0c9"></div>أخضر فاتح: التوازن</div>
+<div class="card"><div class="sw" style="background:#cbb8ee"></div>ليلكي: الأحلام</div>
+</div>
+</section>
+
+<section id="libra">
+<h2>برج الميزان ♎</h2>
+<div class="card"><h3>المميزات اللي تنگال عنه</h3><p>• يحب العدل والإنصاف<br>• ذوقه حلو ويحب الجمال<br>• لبق ومحترم بالكلام<br>• اجتماعي ويحب السلام<br>• يسمع الطرفين قبل ما يحكم</p></div>
+<div class="card"><h3>العيوب</h3><p>• يتردد هواي بالقرار<br>• يتجنب المواجهة<br>• يجامل حتى على حساب نفسه<br>• يتأثر برأي غيره</p></div>
+<p class="c">وهذا كلام أبراج للتسلية، وإنتي أحلى من أي وصف.</p>
+</section>
+
+<section id="game" class="c">
+<h2>لعبة الورود المتشابهة</h2>
+<p>افتحي ورقتين متشابهات. <span id="score"></span></p>
+<div class="game" id="board"></div>
+<p><button id="again">من جديد</button></p>
+</section>
+
+<p class="c" style="margin-top:32px;color:var(--soft)">صنع من علي، من أجلج 🤍</p>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+function route(){const s=[...document.querySelectorAll('section')];let h=location.hash.slice(1);if(!s.some(x=>x.id===h))h='home';s.forEach(x=>x.hidden=x.id!==h);document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+h));scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>$('flower').textContent=b.dataset.m);
+document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{$('replyText').textContent=b.dataset.a;$('reply').hidden=false;$('note').value=b.textContent+'\n'});
+$('copy').onclick=()=>{const n=$('note');n.select();(navigator.clipboard?navigator.clipboard.writeText(n.value):Promise.reject()).then(()=>$('copy').textContent='انتسخ',()=>$('copy').textContent='انسخيه بالضغط المطوّل')};
+function start(){const c=[...'🌹🌷🌸🌻🌺🌼💐🪻'];const d=c.concat(c);for(let i=d.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[d[i],d[j]]=[d[j],d[i]]}
+let open=[],found=0,tries=0,board=$('board');board.innerHTML='';$('score').textContent='';
+d.forEach(f=>{const b=document.createElement('button');b.textContent='';b.setAttribute('aria-label','ورقة');b.onclick=()=>{if(open.length===2||b.textContent)return;b.textContent=f;open.push(b);if(open.length<2)return;tries++;const[x,y]=open;if(x.textContent===y.textContent){found++;open=[];$('score').textContent=found===8?'فزتي! بـ '+tries+' محاولة 🎉':'لگيتي '+found+' من 8'}else setTimeout(()=>{x.textContent=y.textContent='';open=[]},800)};board.appendChild(b)})}
+$('again').onclick=start;start();
+</script>
+</body>
+</html>
